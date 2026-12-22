@@ -1,0 +1,12 @@
+{
+  "_id": {
+    "$oid": "6650a2f0c1a2b3c4d5e6f101"
+  },
+  "hotelId": {
+    "$oid": "6650a1f0c1a2b3c4d5e6f001"
+  },
+  "number": "305",
+  "floor": 3,
+  "roomTypeCode": "DLX",
+  "status": "available"
+}
