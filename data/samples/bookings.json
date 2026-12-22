@@ -1,0 +1,48 @@
+{
+  "_id": {
+    "$oid": "6650a4f0c1a2b3c4d5e6f301"
+  },
+  "guest": {
+    "_id": {
+      "$oid": "6650a3f0c1a2b3c4d5e6f201"
+    },
+    "fullName": "Aruzhan Bekova"
+  },
+  "hotel": {
+    "_id": {
+      "$oid": "6650a1f0c1a2b3c4d5e6f001"
+    },
+    "name": "Saryarka Grand Hotel",
+    "city": "Astana"
+  },
+  "room": {
+    "_id": {
+      "$oid": "6650a2f0c1a2b3c4d5e6f101"
+    },
+    "number": "305",
+    "roomTypeName": "Deluxe"
+  },
+  "checkIn": {
+    "$date": "2027-03-14T14:00:00Z"
+  },
+  "checkOut": {
+    "$date": "2027-03-17T12:00:00Z"
+  },
+  "nights": 3,
+  "guestsCount": 2,
+  "totalPrice": 126000,
+  "status": "completed",
+  "payments": [
+    {
+      "amount": 126000,
+      "method": "kaspi",
+      "status": "paid",
+      "paidAt": {
+        "$date": "2027-02-28T11:47:00Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2027-02-28T11:45:00Z"
+  }
+}

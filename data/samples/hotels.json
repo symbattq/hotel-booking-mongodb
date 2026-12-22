@@ -1,0 +1,104 @@
+{
+  "_id": {
+    "$oid": "6650a1f0c1a2b3c4d5e6f001"
+  },
+  "name": "Saryarka Grand Hotel",
+  "city": "Astana",
+  "stars": 4,
+  "address": {
+    "street": "Kabanbay Batyr Ave 15",
+    "district": "Yesil",
+    "location": {
+      "lat": 51.1283,
+      "lng": 71.4305
+    }
+  },
+  "amenities": [
+    "wifi",
+    "breakfast",
+    "parking",
+    "gym",
+    "airport-shuttle"
+  ],
+  "managerEmail": "manager@saryarkagrand.kz",
+  "roomTypes": [
+    {
+      "code": "STD",
+      "name": "Standard",
+      "capacity": 2,
+      "basePrice": 28000,
+      "bedType": "queen",
+      "amenities": [
+        "wifi",
+        "tv"
+      ]
+    },
+    {
+      "code": "DLX",
+      "name": "Deluxe",
+      "capacity": 2,
+      "basePrice": 42000,
+      "bedType": "king",
+      "amenities": [
+        "wifi",
+        "tv",
+        "minibar",
+        "city-view"
+      ]
+    },
+    {
+      "code": "STE",
+      "name": "Suite",
+      "capacity": 4,
+      "basePrice": 75000,
+      "bedType": "king",
+      "amenities": [
+        "wifi",
+        "tv",
+        "minibar",
+        "bathtub",
+        "living-room"
+      ]
+    }
+  ],
+  "ratingAvg": 4.6,
+  "reviewCount": 128,
+  "latestReviews": [
+    {
+      "reviewId": {
+        "$oid": "6650a5f0c1a2b3c4d5e6f401"
+      },
+      "guestName": "Aruzhan Bekova",
+      "rating": 5,
+      "text": "Spacious Deluxe room with a great view of the Baiterek. Fast check-in.",
+      "createdAt": {
+        "$date": "2027-03-18T09:12:00Z"
+      }
+    },
+    {
+      "reviewId": {
+        "$oid": "6650a5f0c1a2b3c4d5e6f3f7"
+      },
+      "guestName": "Daniyar Seitkali",
+      "rating": 4,
+      "text": "Good breakfast, but the parking was full in the evening.",
+      "createdAt": {
+        "$date": "2027-03-15T20:40:00Z"
+      }
+    },
+    {
+      "reviewId": {
+        "$oid": "6650a5f0c1a2b3c4d5e6f3e2"
+      },
+      "guestName": "Elena Kim",
+      "rating": 5,
+      "text": "Quiet room and very helpful staff at the reception.",
+      "createdAt": {
+        "$date": "2027-03-11T08:05:00Z"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2026-09-01T10:00:00Z"
+  }
+}

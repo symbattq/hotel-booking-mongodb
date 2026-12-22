@@ -1,0 +1,19 @@
+{
+  "_id": {
+    "$oid": "6650a5f0c1a2b3c4d5e6f401"
+  },
+  "hotelId": {
+    "$oid": "6650a1f0c1a2b3c4d5e6f001"
+  },
+  "guestId": {
+    "$oid": "6650a3f0c1a2b3c4d5e6f201"
+  },
+  "bookingId": {
+    "$oid": "6650a4f0c1a2b3c4d5e6f301"
+  },
+  "rating": 5,
+  "text": "Spacious Deluxe room with a great view of the Baiterek. Fast check-in.",
+  "createdAt": {
+    "$date": "2027-03-18T09:12:00Z"
+  }
+}

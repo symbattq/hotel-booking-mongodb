@@ -1,0 +1,20 @@
+{
+  "_id": {
+    "$oid": "6650a3f0c1a2b3c4d5e6f201"
+  },
+  "fullName": "Aruzhan Bekova",
+  "email": "aruzhan.bekova@mail.kz",
+  "phone": "+77015553412",
+  "country": "Kazakhstan",
+  "registeredAt": {
+    "$date": "2026-11-20T16:25:00Z"
+  },
+  "favoriteHotelIds": [
+    {
+      "$oid": "6650a1f0c1a2b3c4d5e6f001"
+    },
+    {
+      "$oid": "6650a1f0c1a2b3c4d5e6f014"
+    }
+  ]
+}
